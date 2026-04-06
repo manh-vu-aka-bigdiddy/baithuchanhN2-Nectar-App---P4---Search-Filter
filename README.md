@@ -1,12 +1,12 @@
 Họ và tên: Vũ Tiến Mạnh
 MSSV: 23810310375
 
-KQ:
+Kết quả hiển thị:
 
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/10d9745c-1473-41be-a19a-933cf41d8c32" />
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/f92a6edf-4e7d-4f6f-abe1-49c03729276b" />
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/70c2fca3-9e07-4140-b89e-4c03fbd3c20f" />
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/f8c60349-2bfc-4763-880a-b2497effbff1" />
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/1dcca267-cd0b-4050-bd48-2e54cdecb614" />
-<img width="960" height="2079" alt="image" src="https://github.com/user-attachments/assets/d6c287fc-3152-4a43-8ba2-245bbfa98366" />
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/773c1309-3f89-4aa3-b641-56187fa274b6" />
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/95a96f2c-4024-4b79-ad98-a1b53164cc71" />
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/e4d071a4-d9a6-4291-aac5-75efdfd9e7bf" />
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/b9b2fd2a-ae79-4588-9142-6e67b3e17ac0" />
+
+
 
